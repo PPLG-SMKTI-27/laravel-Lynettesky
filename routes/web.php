@@ -1,7 +1,12 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
-use App\Http\Controllers\ProjectsController;
 
-Route::get('/', [ProjectsController::class, 'index']);
-Route::get('/projects', [ProjectsController::class, 'projects']);
+Route::get('/', function () {
+    return view('home');
+});
+
+Route::get('/project', function () {
+    return view('project');
+});
+
